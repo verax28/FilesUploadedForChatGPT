@@ -1,0 +1,207 @@
+> Task :createMinecraftArtifacts UP-TO-DATE
+> Task :compileJava UP-TO-DATE
+> Task :processResources
+> Task :classes
+> Task :downloadAssets UP-TO-DATE
+> Task :writeClientLegacyClasspath UP-TO-DATE
+> Task :prepareClientRun UP-TO-DATE
+
+> Task :runClient
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[02:27:15] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeclientdev, --version, 21.1.268, --assetIndex, 17, --assetsDir, C:\\Users\\User\\.gradle\\caches\\neoformruntime\\assets, --gameDir, ., --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.268, --fml.neoFormVersion, 20240808.144430, --quickPlaySingleplayer, Mirror Test]
+[02:27:15] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: JVM identified as Microsoft OpenJDK 64-Bit Server VM 21.0.11+10-LTS
+[02:27:15] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.11 by Microsoft; OS Windows 11 arch amd64 version 10.0
+[02:27:16] [main/INFO] [ne.ne.fm.lo.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[02:27:16] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
+[02:27:18] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
+[02:27:18] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/User/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/26d01f0567ab46e9ca0d2ed89d0ecc11aadbd433/sponge-mixin-0.16.4+mixin.0.8.7.jar%23138!/ Service=ModLauncher Env=CLIENT
+[02:27:19] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: NVIDIA GeForce RTX 3050/PCIe/SSE2 GL version 4.6.0 NVIDIA 621.01, NVIDIA Corporation
+[02:27:19] [main/INFO] [ne.ne.fm.lo.mo.lo.JarInJarDependencyLocator/]: Found 5 dependencies adding them to mods collection
+[02:27:19] [main/INFO] [ne.ne.fm.lo.mo.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Apollib 1.2.0 (apollib)
+		Curios API 9.6.1+1.21.1 (curios)
+		Jade 15.10.6+neoforge (jade)
+		Just Enough Items 19.76.1.482 (jei)
+		Lithostitched 1.8.1 (lithostitched)
+		MezzConfig 0.7.1 (mezz_config)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.268 (neoforge)
+		Thaumaturge 1.1.0 (thaumaturge)
+		Thaumic Optics 0.1.0 (thaumicoptics)
+[02:27:21] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[02:27:21] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[02:27:21] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclientdev' with arguments [--version, 21.1.268, --gameDir, ., --assetsDir, C:\Users\User\.gradle\caches\neoformruntime\assets, --assetIndex, 17, --quickPlaySingleplayer, Mirror Test]
+[02:27:22] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[02:27:22] [main/WARN] [mixin/]: Reference map 'curios.refmap.json' for curios.mixins.json could not be read. If this is a development environment you can ignore this message
+[02:27:23] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[02:27:27] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 229 Datafixer optimizations took 917 milliseconds
+[02:27:37] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[02:27:37] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[02:27:37] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[02:27:37] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[02:27:37] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[02:27:37] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/User/.config/freebuff-desktop/local-projects/f030092f-aff8-4bb7-8dab-7727d5344249/build/moddev/artifacts/neoforge-21.1.268.jar%23192!/assets/.mcassetsroot' uses unexpected schema
+[02:27:37] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/User/.config/freebuff-desktop/local-projects/f030092f-aff8-4bb7-8dab-7727d5344249/build/moddev/artifacts/neoforge-21.1.268.jar%23192!/data/.mcassetsroot' uses unexpected schema
+[02:27:37] [Render thread/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[02:27:37] [Render thread/INFO] [minecraft/Minecraft]: Setting user: Dev
+[02:27:37] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.3+5
+[02:27:37] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.268, for MC 1.21.1
+[02:27:38] [modloading-worker-0/INFO] [me.je.li.lo.PluginCaller/]: Sending ConfigManager...
+[02:27:38] [modloading-worker-0/INFO] [me.je.li.lo.PluginCaller/]: Sending ConfigManager took 2.853 milliseconds
+[02:27:47] [Render thread/INFO] [ne.ne.ne.ga.GameTestHooks/]: Enabled Gametest Namespaces: [thaumicoptics]
+[02:27:47] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources, mod/lithostitched, mod/apollib, mod/curios, mod/jade, mod/thaumaturge, mod/thaumicoptics, mod/mezz_config, mod/neoforge, mod/jei
+[02:27:47] [Worker-Main-2/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.1.05.hex, loading
+[02:27:47] [Worker-Main-3/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-15.1.05.hex, loading
+[02:27:49] [Worker-Main-5/INFO] [sn.ja.Jade/]: Start loading plugin from snownee.jade.addon.vanilla.VanillaPlugin
+[02:27:49] [Worker-Main-5/INFO] [sn.ja.Jade/]: Bootstrapped plugin from snownee.jade.addon.vanilla.VanillaPlugin in 26.80 ms
+[02:27:49] [Worker-Main-5/INFO] [sn.ja.Jade/]: Loaded plugin from snownee.jade.addon.vanilla.VanillaPlugin in 31.62 ms
+[02:27:49] [Worker-Main-5/INFO] [sn.ja.Jade/]: Start loading plugin from snownee.jade.addon.universal.UniversalPlugin
+[02:27:49] [Worker-Main-5/INFO] [sn.ja.Jade/]: Bootstrapped plugin from snownee.jade.addon.universal.UniversalPlugin in 2.864 ms
+[02:27:49] [Worker-Main-5/INFO] [sn.ja.Jade/]: Loaded plugin from snownee.jade.addon.universal.UniversalPlugin in 3.330 ms
+[02:27:49] [Worker-Main-5/INFO] [sn.ja.Jade/]: Start loading plugin from snownee.jade.addon.debug.DebugPlugin
+[02:27:49] [Worker-Main-5/INFO] [sn.ja.Jade/]: Bootstrapped plugin from snownee.jade.addon.debug.DebugPlugin in 1.212 ms
+[02:27:49] [Worker-Main-5/INFO] [sn.ja.Jade/]: Loaded plugin from snownee.jade.addon.debug.DebugPlugin in 1.668 ms
+[02:27:49] [Worker-Main-5/INFO] [sn.ja.Jade/]: Start loading plugin from snownee.jade.addon.core.CorePlugin
+[02:27:49] [Worker-Main-5/INFO] [sn.ja.Jade/]: Bootstrapped plugin from snownee.jade.addon.core.CorePlugin in 1.844 ms
+[02:27:49] [Worker-Main-5/INFO] [sn.ja.Jade/]: Loaded plugin from snownee.jade.addon.core.CorePlugin in 2.129 ms
+[02:27:49] [Worker-Main-5/INFO] [sn.ja.Jade/]: Start loading plugin from snownee.jade.addon.access.AccessibilityPlugin
+[02:27:49] [Worker-Main-5/INFO] [sn.ja.Jade/]: Bootstrapped plugin from snownee.jade.addon.access.AccessibilityPlugin in 2.392 ms
+[02:27:49] [Worker-Main-5/INFO] [sn.ja.Jade/]: Loaded plugin from snownee.jade.addon.access.AccessibilityPlugin in 2.808 ms
+[02:27:49] [Worker-Main-5/INFO] [sn.ja.Jade/]: Start loading plugin from com.leclowndu93150.thaumaturge.compat.jade.ThaumaturgeJadePlugin
+[02:27:49] [Worker-Main-5/INFO] [sn.ja.Jade/]: Bootstrapped plugin from com.leclowndu93150.thaumaturge.compat.jade.ThaumaturgeJadePlugin in 3.343 ms
+[02:27:49] [Worker-Main-5/INFO] [sn.ja.Jade/]: Loaded plugin from com.leclowndu93150.thaumaturge.compat.jade.ThaumaturgeJadePlugin in 3.774 ms
+[02:27:49] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play
+[02:27:49] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[02:27:49] [Render thread/INFO] [mojang/Library]: OpenAL initialized on device OpenAL Soft on Динамики (MR720)
+[02:27:49] [Render thread/INFO] [minecraft/SoundEngine]: Sound engine started
+[02:27:49] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[02:27:49] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[02:27:49] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[02:27:49] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[02:27:49] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 4096x4096x4 minecraft:textures/atlas/armor_trims.png-atlas
+[02:27:49] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[02:27:49] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[02:27:49] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[02:27:49] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[02:27:49] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x512x0 minecraft:textures/atlas/particles.png-atlas
+[02:27:49] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[02:27:49] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[02:27:49] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[02:27:49] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[02:27:49] [Render thread/WARN] [minecraft/ShaderInstance]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[02:27:50] [Render thread/INFO] [ne.ne.ne.cl.en.an.js.AnimationLoader/]: Loaded 0 entity animations
+[02:27:50] [Render thread/INFO] [thaumaturge/]: Serving 161 wand assembly recipes from 6 caps and 18 rods
+[02:27:51] [Render thread/INFO] [minecraft/RecipeManager]: Loaded 1957 recipes
+[02:27:51] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1875 advancements
+[02:27:51] [Render thread/INFO] [Curios API/]: Loaded 10 curio slots
+[02:27:51] [Render thread/WARN] [minecraft/MappedRegistry]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:item] are present in data pack: c:nuggets/copper, c:nuggets/lead, c:nuggets/silver, c:nuggets/tin
+[02:27:55] [Render thread/INFO] [Curios API/]: Loaded 1 curio entities
+[02:27:55] [Render thread/INFO] [sn.ja.Jade/]: LootTableMineableCollector took 4.096 ms
+[02:27:55] [Server thread/INFO] [minecraft/IntegratedServer]: Starting integrated minecraft server version 1.21.1
+[02:27:55] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[02:27:55] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[02:27:55] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[02:27:55] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[02:27:55] [progressListener/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 171 ms
+[02:27:56] [Server thread/INFO] [thaumaturge/]: Loaded aspect index for 1653 items from C:\Users\User\.config\freebuff-desktop\local-projects\f030092f-aff8-4bb7-8dab-7727d5344249\run\config\thaumaturge\aspect_index.json
+[02:27:56] [Server thread/INFO] [minecraft/IntegratedServer]: Changing view distance to 12, from 10
+[02:27:56] [Server thread/INFO] [minecraft/IntegratedServer]: Changing simulation distance to 12, from 0
+[02:27:56] [Server thread/INFO] [minecraft/PlayerList]: Dev[local:E:6ea5d244] logged in with entity id 1 at (308.02748290220103, -59.125, 89.95350625247605)
+[02:27:56] [Server thread/INFO] [minecraft/MinecraftServer]: Dev joined the game
+[02:27:56] [Render thread/INFO] [me.je.co.ut.LoggedTimer/]: Starting JEI...
+[02:27:56] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Configuring JEI...
+[02:27:56] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Configuring JEI took 1.025 milliseconds
+[02:27:56] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering item subtypes...
+[02:27:56] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering item subtypes took 4.294 milliseconds
+[02:27:56] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering fluid subtypes...
+[02:27:56] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering fluid subtypes took 209.3 microseconds
+[02:27:56] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering ingredients...
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCallerTimerRunnable/]: Registering ingredients: jei:minecraft took 100.1 milliseconds
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering ingredients took 104.8 milliseconds
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering extra ingredients...
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering extra ingredients took 10.75 milliseconds
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering search ingredient aliases...
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering search ingredient aliases took 173.5 microseconds
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering Mod Info...
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering Mod Info took 402.9 microseconds
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering advanced search...
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering advanced search took 196.8 microseconds
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering categories...
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCallerTimerRunnable/]: Registering categories: jei:minecraft took 27.12 milliseconds
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering categories took 40.95 milliseconds
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering vanilla category extensions...
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering vanilla category extensions took 5.745 milliseconds
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering recipe catalysts...
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering recipe catalysts took 2.372 milliseconds
+[02:27:57] [Render thread/INFO] [me.je.co.ut.LoggedTimer/]: Building recipe registry...
+[02:27:57] [Render thread/INFO] [me.je.co.ut.LoggedTimer/]: Building recipe registry took 12.17 milliseconds
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering advanced plugins...
+[02:27:57] [Render thread/INFO] [me.je.li.lo.re.AdvancedRegistration/]: Added typed recipe manager plugin: class mezz.jei.library.plugins.vanilla.crafting.FireworkStarRecipeManagerPlugin
+[02:27:57] [Render thread/INFO] [me.je.li.lo.re.AdvancedRegistration/]: Added typed recipe manager plugin: class mezz.jei.library.plugins.vanilla.crafting.FireworkRocketRecipeManagerPlugin
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCallerTimerRunnable/]: Registering advanced plugins: jei:minecraft took 17.48 milliseconds
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering advanced plugins took 17.88 milliseconds
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering recipes...
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCallerTimerRunnable/]: Registering recipes: jei:minecraft took 309.8 milliseconds
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCallerTimerRunnable/]: Registering recipes: thaumaturge:jei_plugin took 64.15 milliseconds
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCallerTimerRunnable/]: Registering recipes: jei:internal took 34.95 milliseconds
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering recipes took 410.0 milliseconds
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering recipes transfer handlers...
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering recipes transfer handlers took 4.173 milliseconds
+[02:27:57] [Render thread/INFO] [me.je.co.ut.LoggedTimer/]: Building runtime...
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering gui handlers...
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering gui handlers took 13.22 milliseconds
+[02:27:57] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering Runtime...
+[02:27:57] [Render thread/INFO] [me.je.gu.st.JeiGuiStarter/]: Starting JEI GUI
+[02:27:57] [Render thread/INFO] [me.je.co.ut.LoggedTimer/]: Building ingredient list...
+[02:27:57] [Render thread/INFO] [me.je.co.ut.LoggedTimer/]: Building ingredient list took 19.42 milliseconds
+[02:27:57] [Render thread/INFO] [me.je.co.ut.LoggedTimer/]: Building ingredient filter...
+����. 28, 2026 2:27:57 AM mezz.jei.modshade.org.apache.lucene.internal.vectorization.VectorizationProvider lookup
+WARNING: Java vector incubator module is not readable. For optimal vector performance, pass '--add-modules jdk.incubator.vector' to enable Vector API.
+[02:27:58] [Render thread/INFO] [me.je.gu.in.IngredientFilter/]: Adding 2637 ingredients
+[02:27:58] [Render thread/INFO] [me.je.gu.in.IngredientFilter/]: Added 2637 ingredients
+[02:27:58] [Render thread/INFO] [me.je.co.ut.LoggedTimer/]: Building ingredient filter took 627.1 milliseconds
+[02:27:58] [Render thread/INFO] [me.je.li.lo.PluginCallerTimerRunnable/]: Registering Runtime: jei:neoforge_gui took 755.1 milliseconds
+[02:27:58] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Registering Runtime took 755.7 milliseconds
+[02:27:58] [Render thread/INFO] [me.je.co.ut.LoggedTimer/]: Building runtime took 777.1 milliseconds
+[02:27:58] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Sending Runtime...
+[02:27:58] [Render thread/INFO] [me.je.li.lo.PluginCallerTimerRunnable/]: Sending Runtime: thaumaturge:jei_plugin took 21.17 milliseconds
+[02:27:58] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Sending Runtime took 21.75 milliseconds
+[02:27:58] [Render thread/INFO] [me.je.co.ut.LoggedTimer/]: Starting JEI took 1.488 seconds
+[02:27:58] [Render thread/INFO] [sn.ja.Jade/]: Received config from the server: 
+[02:27:58] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 58 advancements
+[02:29:40] [Server thread/INFO] [minecraft/IntegratedServer]: Saving and pausing game...
+[02:29:40] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[02:29:40] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/thaumaturge:outer_lands
+[02:29:40] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[02:29:40] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[02:29:48] [Server thread/INFO] [minecraft/IntegratedServer]: Saving and pausing game...
+[02:29:48] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[02:29:48] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/thaumaturge:outer_lands
+[02:29:48] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[02:29:48] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[02:29:48] [Render thread/INFO] [me.je.li.st.JeiStarter/]: Stopping JEI
+[02:29:48] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Sending Runtime Unavailable...
+[02:29:48] [Render thread/INFO] [me.je.ne.pl.ne.NeoForgeGuiPlugin/]: Stopping JEI GUI
+[02:29:48] [Render thread/INFO] [me.je.li.lo.PluginCaller/]: Sending Runtime Unavailable took 3.977 milliseconds
+[02:29:48] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Dev lost connection: Disconnected
+[02:29:48] [Server thread/INFO] [minecraft/MinecraftServer]: Dev left the game
+[02:29:48] [Server thread/INFO] [minecraft/ServerCommonPacketListenerImpl]: Stopping singleplayer server as player logged out
+[02:29:48] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[02:29:48] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[02:29:48] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[02:29:49] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[02:29:49] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/thaumaturge:outer_lands
+[02:29:49] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[02:29:49] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[02:29:49] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (Mirror Test): All chunks are saved
+[02:29:49] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (outer_lands): All chunks are saved
+[02:29:49] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[02:29:49] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[02:29:49] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[02:29:50] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
+
+BUILD SUCCESSFUL in 2m 59s
+7 actionable tasks: 2 executed, 5 up-to-date
