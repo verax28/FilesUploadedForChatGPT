@@ -1,0 +1,62 @@
+{
+  "category": "thaumaturge:artifice",
+  "name": "research.thaumicoptics.sight_through_silver.title",
+  "parents": [
+    "thaumaturge:mirror"
+  ],
+  "column": -8,
+  "row": 1,
+  "icons": [
+    "thaumicoptics:mirror_eye"
+  ],
+  "stages": [
+    {
+      "text": "research.thaumicoptics.sight_through_silver.stage_0",
+      "obtain": [
+        {
+          "items": [
+            "thaumaturge:mirrored_glass"
+          ],
+          "amount": 1
+        }
+      ],
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ],
+      "required_research": [
+        "thaumaturge:mirror"
+      ]
+    },
+    {
+      "text": "research.thaumicoptics.sight_through_silver.stage_1",
+      "recipes": [
+        "thaumicoptics:infusion/mirror_eye",
+        "thaumicoptics:infusion/revelation_display"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:sensus",
+      "amount": 6
+    },
+    {
+      "aspect": "thaumaturge:vitreus",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:auram",
+      "amount": 3
+    }
+  ],
+  "complexity": 3
+}

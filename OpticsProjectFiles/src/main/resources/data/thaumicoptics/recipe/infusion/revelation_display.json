@@ -1,0 +1,42 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:sensus",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:lux",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:vacuos",
+      "amount": 4
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:mirrored_glass"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:mirrored_glass"
+    },
+    {
+      "item": "thaumaturge:mirrored_glass"
+    },
+    {
+      "item": "minecraft:ender_pearl"
+    },
+    {
+      "item": "minecraft:glowstone"
+    }
+  ],
+  "instability": 1,
+  "research": {
+    "entry": "thaumicoptics:sight_through_silver"
+  },
+  "result": {
+    "id": "thaumicoptics:revelation_display",
+    "count": 1
+  }
+}

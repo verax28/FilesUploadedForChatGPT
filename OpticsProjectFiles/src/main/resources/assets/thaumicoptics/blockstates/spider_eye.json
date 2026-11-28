@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "thaumicoptics:block/spider_eye"
+    },
+    "facing=south": {
+      "model": "thaumicoptics:block/spider_eye",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "thaumicoptics:block/spider_eye",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "thaumicoptics:block/spider_eye",
+      "y": 90
+    },
+    "facing=up": {
+      "model": "thaumicoptics:block/spider_eye",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "thaumicoptics:block/spider_eye",
+      "x": 90
+    }
+  }
+}

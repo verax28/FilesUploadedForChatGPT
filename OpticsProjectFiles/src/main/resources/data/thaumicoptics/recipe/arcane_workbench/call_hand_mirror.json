@@ -1,0 +1,36 @@
+{
+  "type": "thaumaturge:arcane_workbench_shapeless",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "aspect": "thaumaturge:aqua"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "thaumaturge:mirrored_glass"
+    },
+    {
+      "item": "thaumaturge:mirrored_glass"
+    },
+    {
+      "item": "thaumaturge:cluster_silver"
+    },
+    {
+      "item": "minecraft:string"
+    }
+  ],
+  "research": {
+    "entry": "thaumicoptics:silver_call_network"
+  },
+  "result": {
+    "id": "thaumicoptics:call_hand_mirror",
+    "count": 1
+  },
+  "vis": 50
+}

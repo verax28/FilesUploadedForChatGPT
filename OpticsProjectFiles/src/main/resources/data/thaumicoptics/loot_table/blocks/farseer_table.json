@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "thaumicoptics:blocks/farseer_table",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "thaumicoptics:farseer_table"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

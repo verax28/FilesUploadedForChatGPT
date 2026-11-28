@@ -1,0 +1,45 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:sensus",
+      "amount": 6
+    },
+    {
+      "aspect": "thaumaturge:auram",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:vitreus",
+      "amount": 6
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:mirrored_glass"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:cluster_silver"
+    },
+    {
+      "item": "thaumaturge:cluster_silver"
+    },
+    {
+      "item": "minecraft:ender_pearl"
+    },
+    {
+      "item": "thaumaturge:mirrored_glass"
+    },
+    {
+      "item": "thaumaturge:mirrored_glass"
+    }
+  ],
+  "instability": 1,
+  "research": {
+    "entry": "thaumicoptics:sight_through_silver"
+  },
+  "result": {
+    "id": "thaumicoptics:mirror_eye",
+    "count": 1
+  }
+}

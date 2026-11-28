@@ -1,0 +1,58 @@
+{
+  "category": "thaumaturge:artifice",
+  "name": "research.thaumicoptics.spider_sight.title",
+  "parents": [
+    "thaumaturge:mirror"
+  ],
+  "column": -8,
+  "row": 2,
+  "icons": [
+    "thaumicoptics:spider_eye"
+  ],
+  "stages": [
+    {
+      "text": "research.thaumicoptics.spider_sight.stage_0",
+      "obtain": [
+        {
+          "items": [
+            "minecraft:spider_eye"
+          ],
+          "amount": 1
+        },
+        {
+          "items": [
+            "minecraft:string"
+          ],
+          "amount": 1
+        }
+      ],
+      "required_knowledge": [
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ],
+      "required_research": [
+        "thaumaturge:mirror"
+      ]
+    },
+    {
+      "text": "research.thaumicoptics.spider_sight.stage_1",
+      "recipes": [
+        "thaumicoptics:arcane_workbench/spider_eye"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:bestia",
+      "amount": 6
+    },
+    {
+      "aspect": "thaumaturge:tenebrae",
+      "amount": 4
+    }
+  ],
+  "complexity": 1
+}

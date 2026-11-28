@@ -1,0 +1,35 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:perditio"
+    },
+    {
+      "aspect": "thaumaturge:aqua"
+    }
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:string"
+    },
+    "E": {
+      "item": "minecraft:spider_eye"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    }
+  },
+  "pattern": [
+    "SES",
+    "EGE",
+    "SES"
+  ],
+  "research": {
+    "entry": "thaumicoptics:spider_sight"
+  },
+  "result": {
+    "id": "thaumicoptics:spider_eye",
+    "count": 1
+  },
+  "vis": 50
+}

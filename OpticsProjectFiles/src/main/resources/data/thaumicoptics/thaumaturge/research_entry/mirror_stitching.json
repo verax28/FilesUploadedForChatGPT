@@ -1,0 +1,53 @@
+{
+  "category": "thaumaturge:artifice",
+  "name": "research.thaumicoptics.mirror_stitching.title",
+  "parents": [
+    "thaumicoptics:sight_through_silver"
+  ],
+  "column": -10,
+  "row": 1,
+  "icons": [
+    "thaumicoptics:revelation_display"
+  ],
+  "stages": [
+    {
+      "text": "research.thaumicoptics.mirror_stitching.stage_0",
+      "obtain": [
+        {
+          "items": [
+            "thaumicoptics:revelation_display"
+          ],
+          "amount": 2
+        }
+      ],
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:artifice",
+          "amount": 2
+        }
+      ],
+      "required_research": [
+        "thaumicoptics:sight_through_silver"
+      ]
+    },
+    {
+      "text": "research.thaumicoptics.mirror_stitching.stage_1"
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 6
+    },
+    {
+      "aspect": "thaumaturge:vinculum",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:vitreus",
+      "amount": 3
+    }
+  ],
+  "complexity": 3
+}

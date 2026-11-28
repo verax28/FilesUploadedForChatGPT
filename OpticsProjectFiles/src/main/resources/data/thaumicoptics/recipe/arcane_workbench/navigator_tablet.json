@@ -1,0 +1,30 @@
+{
+  "type": "thaumaturge:arcane_workbench_shapeless",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "aspect": "thaumaturge:aer"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "thaumaturge:mirrored_glass"
+    },
+    {
+      "item": "minecraft:compass"
+    },
+    {
+      "tag": "c:ingots/gold"
+    }
+  ],
+  "research": {
+    "entry": "thaumicoptics:birdseye"
+  },
+  "result": {
+    "id": "thaumicoptics:navigator_tablet",
+    "count": 1
+  },
+  "vis": 50
+}
